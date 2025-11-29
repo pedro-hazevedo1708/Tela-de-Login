@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <title>Pagina Inicial | Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- TELA DE LOGIN -->
+    <div class="container" id="loginContainer">
+        <div class="lado-esquerdo">
+            <div class="imagem-container">
+                <img src="imagem.svg" class="imagem-login" alt="Imagem de Login">
+                <p class="texto-imagem">Faça Login</p>
+            </div>
+        </div>
+        <div class="lado-direito">
+            <div class="form-login">
+                <label for="username"><i class='bx bx-user'></i></label>
+                <input type="text" id="username" placeholder="Usuário" required>
+
+                <label for="password"><i class='bx bx-lock'></i></label>
+                <input type="password" id="password" placeholder="Senha" required>
+            </div>
+            <div class="btn">
+                <button type="submit">Entrar</button>
+            </div>
+            <div class="google-login">
+                <button type="button"><i class='bx bxl-google'></i> Entrar com Google</button>
+            </div>
+            <div class="register-link">
+                <p>Não tem conta? <a href="#" id="btnRegister">Registre-se aqui</a></p>
+            </div>
+        </div>   
+    </div>
+
+    <!-- TELA DE CADASTRO -->
+    <div class="container hidden" id="registerContainer">
+        <div class="lado-esquerdo">
+            <div class="imagem-container">
+                <img src="imagem.svg" class="imagem-login" alt="Imagem de Registro">
+                <p class="texto-imagem">Crie sua Conta</p>
+            </div>
+        </div>
+        <div class="lado-direito">
+            <div class="form-login">
+                <label for="fullname"><i class='bx bx-user'></i></label>
+                <input type="text" id="fullname" placeholder="Nome Completo" required>
+
+                <label for="email"><i class='bx bx-envelope'></i></label>
+                <input type="email" id="email" placeholder="Email" required>
+
+                <label for="passwordRegister"><i class='bx bx-lock'></i></label>
+                <input type="password" id="passwordRegister" placeholder="Senha" required>
+
+                <label for="passwordConfirm"><i class='bx bx-lock-alt'></i></label>
+                <input type="password" id="passwordConfirm" placeholder="Confirmar Senha" required>
+            </div>
+            <div class="btn">
+                <button type="submit">Registrar</button>
+            </div>
+            <div class="register-link">
+                <p>Já tem conta? <a href="#" id="btnBackLogin">Faça login aqui</a></p>
+            </div>
+        </div>   
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

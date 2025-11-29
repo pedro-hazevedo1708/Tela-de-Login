@@ -1,0 +1,402 @@
+@import url('https://fonts.googleapis.com/css2?family=Science+Gothic:wght@100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Science Gothic', sans-serif;
+    background: linear-gradient(135deg, #54582f 0%, #3d4123 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 10px;
+}
+
+.container{
+    width: 100%;
+    max-width: 900px;
+    height: auto;
+    min-height: 500px;
+    background: #fff;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+    display: flex;
+    border-radius: 20px;
+    overflow: hidden;
+    transition: all 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.container.hidden{
+    display: none;
+    opacity: 0;
+    transform: translateX(100%);
+}
+
+.container.fade-out{
+    animation: slideOutLeft 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards;
+}
+
+.container.fade-in{
+    animation: fadeIn 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards;
+}
+
+@keyframes fadeIn{
+    from{
+        opacity: 0;
+        transform: translateX(100%);
+    }
+    to{
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes slideOutLeft{
+    from{
+        opacity: 1;
+        transform: translateX(0);
+    }
+    to{
+        opacity: 0;
+        transform: translateX(-100%);
+    }
+}
+
+
+.lado-esquerdo{
+    flex: 1;
+    background: linear-gradient(135deg, #54582f 0%, #3d4123 100%);
+    color: #bec092;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 20px;
+    text-align: center;
+    min-height: 300px;
+}
+
+.imagem-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    width: 100%;
+}
+
+.imagem-login{
+    width: 80%;
+    max-width: 200px;
+    height: auto;
+    transition: transform 0.3s ease;
+}
+
+.imagem-login:hover{
+    transform: scale(1.05);
+}
+
+.texto-imagem{
+    font-size: 2.5em;
+    color: #bec092;
+    font-weight: bold;
+    margin: 0;
+    order: -1;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.3);
+    letter-spacing: 1px;
+}
+
+.lado-direito{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 20px;
+    background: linear-gradient(135deg, #bec092 0%, #a8b074 100%);
+    min-height: 300px;
+}
+
+.form-login{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 25px;
+    font-size: 1.1em;
+    width: 100%;
+    gap: 15px;
+}
+
+.form-login label{
+    display: flex;
+    align-items: center;
+    font-size: 1.3em;
+    color: #54582f;
+    margin-bottom: 5px;
+}
+
+.form-login input{
+    padding: 12px 15px;
+    border: 2px solid #54582f;
+    border-radius: 8px;
+    font-size: 1em;
+    font-family: 'Science Gothic', sans-serif;
+    transition: all 0.3s ease;
+    background: rgba(255, 255, 255, 0.9);
+}
+
+.form-login input:focus{
+    outline: none;
+    border-color: #bec092;
+    background: #fff;
+    box-shadow: 0 0 10px rgba(84, 88, 47, 0.2);
+}
+
+.form-login input::placeholder{
+    color: #999;
+}
+
+.btn{
+    width: 100%;
+    margin-bottom: 15px;
+}
+
+.btn button{
+    width: 100%;
+    padding: 12px 20px;
+    background: linear-gradient(135deg, #54582f 0%, #3d4123 100%);
+    color: #bec092;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1.1em;
+    font-weight: bold;
+    font-family: 'Science Gothic', sans-serif;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.btn button:hover{
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(84, 88, 47, 0.3);
+}
+
+.btn button:active{
+    transform: translateY(0);
+}
+
+.google-login{
+    width: 100%;
+}
+
+.google-login button{
+    width: 100%;
+    padding: 12px 20px;
+    background: linear-gradient(135deg, #272b00 0%, #1a1d00 100%);
+    color: #bec092;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1em;
+    font-weight: bold;
+    font-family: 'Science Gothic', sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.google-login button:hover{
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+.register-link{
+    text-align: center;
+    margin-top: 15px;
+    font-size: 0.95em;
+}
+
+.register-link p{
+    margin: 0;
+    color: #54582f;
+    font-weight: 500;
+}
+
+.register-link a{
+    color: #54582f;
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    border-bottom: 2px solid transparent;
+}
+
+.register-link a:hover{
+    border-bottom-color: #54582f;
+    color: #3d4123;
+}
+
+/* Media Queries - Tablets */
+@media (max-width: 768px) {
+    .container{
+        flex-direction: column;
+        min-height: auto;
+        border-radius: 15px;
+    }
+
+    .lado-esquerdo{
+        min-height: 250px;
+        padding: 25px 15px;
+    }
+
+    .texto-imagem{
+        font-size: 2em;
+    }
+
+    .imagem-login{
+        max-width: 150px;
+    }
+
+    .lado-direito{
+        min-height: auto;
+        padding: 25px 15px;
+    }
+
+    .form-login{
+        gap: 12px;
+        margin-bottom: 20px;
+    }
+
+    .form-login input{
+        padding: 10px 12px;
+        font-size: 0.95em;
+    }
+
+    .btn button,
+    .google-login button{
+        padding: 10px 15px;
+        font-size: 1em;
+    }
+
+    .register-link{
+        font-size: 0.9em;
+        margin-top: 12px;
+    }
+}
+
+/* Media Queries - Celulares */
+@media (max-width: 480px) {
+    body{
+        padding: 5px;
+    }
+
+    .container{
+        border-radius: 10px;
+        min-height: auto;
+    }
+
+    .lado-esquerdo{
+        min-height: 200px;
+        padding: 20px 10px;
+    }
+
+    .texto-imagem{
+        font-size: 1.5em;
+        letter-spacing: 0.5px;
+    }
+
+    .imagem-login{
+        max-width: 120px;
+    }
+
+    .imagem-container{
+        gap: 10px;
+    }
+
+    .lado-direito{
+        padding: 20px 10px;
+        min-height: auto;
+    }
+
+    .form-login{
+        gap: 10px;
+        margin-bottom: 15px;
+        font-size: 1em;
+    }
+
+    .form-login label{
+        font-size: 1.1em;
+    }
+
+    .form-login input{
+        padding: 8px 10px;
+        font-size: 0.9em;
+        border-radius: 6px;
+    }
+
+    .btn{
+        margin-bottom: 10px;
+    }
+
+    .btn button,
+    .google-login button{
+        padding: 10px 12px;
+        font-size: 0.9em;
+        border-radius: 6px;
+    }
+
+    .google-login button{
+        gap: 8px;
+    }
+
+    .google-login button i{
+        font-size: 1em;
+    }
+
+    .register-link{
+        font-size: 0.85em;
+        margin-top: 10px;
+    }
+
+    .register-link a{
+        display: block;
+        margin-top: 5px;
+    }
+}
+
+/* Media Queries - Celulares muito pequenos */
+@media (max-width: 360px) {
+    .texto-imagem{
+        font-size: 1.2em;
+        margin-bottom: 10px;
+    }
+
+    .imagem-login{
+        max-width: 100px;
+    }
+
+    .form-login{
+        gap: 8px;
+    }
+
+    .form-login input{
+        padding: 6px 8px;
+        font-size: 0.85em;
+    }
+
+    .btn button,
+    .google-login button{
+        padding: 8px 10px;
+        font-size: 0.85em;
+    }
+
+    .register-link{
+        font-size: 0.8em;
+    }
+}
